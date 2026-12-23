@@ -1,0 +1,2 @@
+{"id":"q1","question":"通用退货期限是几天？","expected_id":"returns","expected_days":7,"answer":"退货期限为7天。"}
+{"id":"q2","question":"耳机多久可以退货？","expected_id":"headset","expected_days":15,"answer":"签收后7天。"}

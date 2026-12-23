@@ -1,0 +1,5 @@
+# Optional local encoders. Provide a local CPU or accelerator build of PyTorch as appropriate.
+torch>=2.6,<3
+torchvision>=0.21
+transformers==5.7.0
+huggingface-hub>=1.5,<2

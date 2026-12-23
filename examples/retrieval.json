@@ -1,0 +1,120 @@
+[
+  {
+    "question": "A100 连接失败",
+    "evidence": {
+      "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0": "长按配对键 5 秒"
+    }
+  },
+  {
+    "question": "头戴耳机续航",
+    "evidence": {
+      "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0": "续航 50 小时"
+    }
+  },
+  {
+    "question": "机械键盘没有响应",
+    "evidence": {
+      "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0": "更换 USB 端口"
+    }
+  },
+  {
+    "question": "充电器外壳破损",
+    "evidence": {
+      "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0": "外壳破损请停止使用"
+    }
+  },
+  {
+    "question": "支持 LDAC 的耳机",
+    "evidence": {
+      "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0": "LDAC"
+    }
+  },
+  {
+    "question": "热插拔键盘",
+    "evidence": {
+      "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0": "热插拔"
+    }
+  },
+  {
+    "question": "双 USB-C 快充",
+    "evidence": {
+      "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0": "双 USB-C"
+    }
+  },
+  {
+    "question": "云声配对",
+    "evidence": {
+      "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0": "删除旧配对记录"
+    }
+  },
+  {
+    "question": "A100 单侧无声",
+    "evidence": {
+      "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0": "左右声道平衡"
+    }
+  },
+  {
+    "question": "K100 连接线",
+    "evidence": {
+      "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0": "检查连接线"
+    }
+  },
+  {
+    "question": "C100 快充瓦数",
+    "evidence": {
+      "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0": "65W"
+    }
+  },
+  {
+    "question": "A100 和 A200 的续航",
+    "evidence": {
+      "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0": "续航 30 小时",
+      "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0": "续航 50 小时"
+    }
+  },
+  {
+    "question": "两款耳机 A100 A200 如何重新配对",
+    "evidence": {
+      "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0": "重新连接",
+      "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0": "重新连接"
+    }
+  },
+  {
+    "question": "A200 蓝牙版本",
+    "evidence": {
+      "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0": "蓝牙 5.4"
+    }
+  },
+  {
+    "question": "A100 蓝牙版本",
+    "evidence": {
+      "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0": "蓝牙 5.3"
+    }
+  },
+  {
+    "question": "K100 键数",
+    "evidence": {
+      "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0": "87 键"
+    }
+  },
+  {
+    "question": "A100 充电盒指示灯闪烁",
+    "evidence": {
+      "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0": "清洁充电触点"
+    }
+  },
+  {
+    "question": "A100 充电盒长期存放",
+    "evidence": {
+      "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1": "电量保持在一半左右"
+    }
+  },
+  {
+    "question": "Z999 怎么配对",
+    "expect_empty": true
+  },
+  {
+    "question": "X998 键盘连接线",
+    "expect_empty": true
+  }
+]

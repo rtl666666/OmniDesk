@@ -1,0 +1,427 @@
+{
+  "retrieval": {
+    "sparse": {
+      "recall_at_3": 1,
+      "mrr_at_10": 0.9375,
+      "ndcg_at_5": 0.9538662191964322,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    "dense": {
+      "recall_at_3": 1,
+      "mrr_at_10": 1.0,
+      "ndcg_at_5": 1.0,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "single": {
+      "recall_at_3": 1,
+      "mrr_at_10": 1.0,
+      "ndcg_at_5": 1.0,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "hybrid": {
+      "recall_at_3": 1,
+      "mrr_at_10": 1.0,
+      "ndcg_at_5": 1.0,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "chat": {
+    "total": 24,
+    "single_round": 0.875,
+    "llm_rate": 0,
+    "intent_accuracy": 1,
+    "macro_f1": 1.0,
+    "tools_exact": 1,
+    "answer_contains_expected": 1,
+    "p95_ms": 156.0,
+    "rows": [
+      {
+        "question": "你好",
+        "intent": "greet",
+        "predicted": "greet",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 16.0
+      },
+      {
+        "question": "查我的订单",
+        "intent": "order",
+        "predicted": "order",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "clarify",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 31.0
+      },
+      {
+        "question": "ORD10002 物流到哪了",
+        "intent": "logistics",
+        "predicted": "logistics",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 47.0
+      },
+      {
+        "question": "ORD10003 退货",
+        "intent": "return",
+        "predicted": "return",
+        "mode": "react",
+        "rounds": 2,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 47.0
+      },
+      {
+        "question": "ORD10001 可以换货吗",
+        "intent": "exchange",
+        "predicted": "exchange",
+        "mode": "react",
+        "rounds": 2,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 47.0
+      },
+      {
+        "question": "A100 ORD10001 没声音，想换一个",
+        "intent": "exchange",
+        "predicted": "exchange",
+        "mode": "react",
+        "rounds": 2,
+        "llm_calls": 0,
+        "status": "awaiting_confirmation",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 218.0
+      },
+      {
+        "question": "A100 和 A200 对比",
+        "intent": "compare",
+        "predicted": "compare",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 32.0
+      },
+      {
+        "question": "K100 有货吗",
+        "intent": "inventory",
+        "predicted": "inventory",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 31.0
+      },
+      {
+        "question": "A200 怎么配对",
+        "intent": "technical",
+        "predicted": "technical",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 156.0
+      },
+      {
+        "question": "K100 怎么用",
+        "intent": "technical",
+        "predicted": "technical",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 94.0
+      },
+      {
+        "question": "C100 参数",
+        "intent": "product",
+        "predicted": "product",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 16.0
+      },
+      {
+        "question": "转人工客服",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 15.0
+      },
+      {
+        "question": "隐私条款",
+        "intent": "policy",
+        "predicted": "policy",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 16.0
+      },
+      {
+        "question": "退款标准",
+        "intent": "policy",
+        "predicted": "policy",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 15.0
+      },
+      {
+        "question": "耳机多久可以退货",
+        "intent": "policy",
+        "predicted": "policy",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 32.0
+      },
+      {
+        "question": "人工",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 15.0
+      },
+      {
+        "question": "真人",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 16.0
+      },
+      {
+        "question": "取消退款，转人工",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 16.0
+      },
+      {
+        "question": "你们太差了",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 15.0
+      },
+      {
+        "question": "骗人",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 0.0
+      },
+      {
+        "question": "我要起诉",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 16.0
+      },
+      {
+        "question": "我要索赔",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 15.0
+      },
+      {
+        "question": "查 ORD10001 订单",
+        "intent": "order",
+        "predicted": "order",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 16.0
+      },
+      {
+        "question": "蓝牙耳机有哪些",
+        "intent": "product",
+        "predicted": "product",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "latency_ms": 16.0
+      }
+    ]
+  },
+  "image": {
+    "method": "clip",
+    "recall_at_1": 1,
+    "recall_at_3": 1,
+    "rankings": [
+      [
+        "A100",
+        [
+          "A100",
+          "A200",
+          "C100"
+        ]
+      ],
+      [
+        "A200",
+        [
+          "A200",
+          "A100",
+          "C100"
+        ]
+      ],
+      [
+        "K100",
+        [
+          "K100",
+          "C100",
+          "A100"
+        ]
+      ],
+      [
+        "C100",
+        [
+          "C100",
+          "A100",
+          "A200"
+        ]
+      ]
+    ]
+  }
+}

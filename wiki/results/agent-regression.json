@@ -1,0 +1,1900 @@
+{
+  "retrieval": {
+    "sparse": {
+      "rows": [
+        {
+          "question": "A100 连接失败",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "头戴耳机续航",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0"
+          ]
+        },
+        {
+          "question": "机械键盘没有响应",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "充电器外壳破损",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0"
+          ]
+        },
+        {
+          "question": "支持 LDAC 的耳机",
+          "rank": 2,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "热插拔键盘",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "双 USB-C 快充",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "云声配对",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0"
+          ]
+        },
+        {
+          "question": "A100 单侧无声",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "K100 连接线",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0"
+          ]
+        },
+        {
+          "question": "C100 快充瓦数",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0"
+          ]
+        },
+        {
+          "question": "A100 和 A200 的续航",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0"
+          ]
+        },
+        {
+          "question": "两款耳机 A100 A200 如何重新配对",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0"
+          ]
+        },
+        {
+          "question": "A200 蓝牙版本",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0"
+          ]
+        },
+        {
+          "question": "A100 蓝牙版本",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "K100 键数",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0"
+          ]
+        },
+        {
+          "question": "A100 充电盒指示灯闪烁",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "A100 充电盒长期存放",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        }
+      ],
+      "negatives": [
+        {
+          "question": "Z999 怎么配对",
+          "passed": true,
+          "top": []
+        },
+        {
+          "question": "X998 键盘连接线",
+          "passed": true,
+          "top": []
+        }
+      ],
+      "empty_accuracy": 1,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.37037037037037035,
+      "mrr_at_10": 0.9722222222222222,
+      "ndcg_at_5": 0.9794960974206365
+    },
+    "single": {
+      "rows": [
+        {
+          "question": "A100 连接失败",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "头戴耳机续航",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0"
+          ]
+        },
+        {
+          "question": "机械键盘没有响应",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "充电器外壳破损",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0"
+          ]
+        },
+        {
+          "question": "支持 LDAC 的耳机",
+          "rank": 2,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "热插拔键盘",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "双 USB-C 快充",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "云声配对",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0"
+          ]
+        },
+        {
+          "question": "A100 单侧无声",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "K100 连接线",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0"
+          ]
+        },
+        {
+          "question": "C100 快充瓦数",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0"
+          ]
+        },
+        {
+          "question": "A100 和 A200 的续航",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0"
+          ]
+        },
+        {
+          "question": "两款耳机 A100 A200 如何重新配对",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0"
+          ]
+        },
+        {
+          "question": "A200 蓝牙版本",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0"
+          ]
+        },
+        {
+          "question": "A100 蓝牙版本",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "K100 键数",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0"
+          ]
+        },
+        {
+          "question": "A100 充电盒指示灯闪烁",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "A100 充电盒长期存放",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        }
+      ],
+      "negatives": [
+        {
+          "question": "Z999 怎么配对",
+          "passed": true,
+          "top": []
+        },
+        {
+          "question": "X998 键盘连接线",
+          "passed": true,
+          "top": []
+        }
+      ],
+      "empty_accuracy": 1,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.37037037037037035,
+      "mrr_at_10": 0.9722222222222222,
+      "ndcg_at_5": 0.9794960974206365
+    },
+    "hybrid": {
+      "rows": [
+        {
+          "question": "A100 连接失败",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "头戴耳机续航",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0"
+          ]
+        },
+        {
+          "question": "机械键盘没有响应",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "充电器外壳破损",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0"
+          ]
+        },
+        {
+          "question": "支持 LDAC 的耳机",
+          "rank": 2,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 0.5,
+          "ndcg_at_5": 0.6309297535714575,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "热插拔键盘",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "双 USB-C 快充",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "云声配对",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0"
+          ]
+        },
+        {
+          "question": "A100 单侧无声",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "K100 连接线",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0"
+          ]
+        },
+        {
+          "question": "C100 快充瓦数",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "54c032a8b5d50fb35e7e4675754f6da59cfe2c69b7401efa43a1c67ac4fdd670-0"
+          ]
+        },
+        {
+          "question": "A100 和 A200 的续航",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0"
+          ]
+        },
+        {
+          "question": "两款耳机 A100 A200 如何重新配对",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0"
+          ]
+        },
+        {
+          "question": "A200 蓝牙版本",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0"
+          ]
+        },
+        {
+          "question": "A100 蓝牙版本",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1"
+          ]
+        },
+        {
+          "question": "K100 键数",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0"
+          ]
+        },
+        {
+          "question": "A100 充电盒指示灯闪烁",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        },
+        {
+          "question": "A100 充电盒长期存放",
+          "rank": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "mrr_at_10": 1.0,
+          "ndcg_at_5": 1.0,
+          "missing_at_3": [],
+          "top": [
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-1",
+            "11355a463fb636156ef527b65d115c5b9b2720582222c9496c22575ff91db271-0",
+            "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+          ]
+        }
+      ],
+      "negatives": [
+        {
+          "question": "Z999 怎么配对",
+          "passed": true,
+          "top": []
+        },
+        {
+          "question": "X998 键盘连接线",
+          "passed": true,
+          "top": []
+        }
+      ],
+      "empty_accuracy": 1,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recall_at_3": 1.0,
+      "precision_at_3": 0.37037037037037035,
+      "mrr_at_10": 0.9722222222222222,
+      "ndcg_at_5": 0.9794960974206365
+    }
+  },
+  "retrieval_revision": "930324ca8e3ec3310121b611e4c7759c0647dc2344e576e9cff2f09f0740970a",
+  "chat_revision": "680811c5fdda48758ab83c36f67887cd6f472d023170076287bf77713ceee6e9",
+  "chat": {
+    "total": 25,
+    "citation_cases": 6,
+    "pass_rate": 1,
+    "trajectory_accuracy": 1,
+    "citation_accuracy": 1,
+    "single_round": 0.88,
+    "llm_rate": 0,
+    "intent_accuracy": 1,
+    "macro_f1": 1.0,
+    "tools_exact": 1,
+    "answer_contains_expected": 1,
+    "p95_ms": 47.0,
+    "rows": [
+      {
+        "case_id": "ea24fb835a171afc7e57a3c8962f56f9aba3b16db328ba032d00caa0030fe48a",
+        "question": "你好",
+        "intent": "greet",
+        "predicted": "greet",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 16.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "b2b5d35d257d3c2d81220825fb86bf9ff096797ad7d0caae87e93d7230ff63a8",
+        "question": "查我的订单",
+        "intent": "order",
+        "predicted": "order",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "clarify",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "list_my_orders",
+            "round": 1,
+            "success": true,
+            "args": {}
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "55e8d60276950662b41b03589774210129cc22ca8f9a3ccce57f628d8e8a00fe",
+        "question": "ORD10002 物流到哪了",
+        "intent": "logistics",
+        "predicted": "logistics",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 47.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "get_order_detail",
+            "round": 1,
+            "success": true,
+            "args": {
+              "order_id": "sha256:e1119a96f0fd0840166fc7e14334d2c3792e6a863f2f923929e903145f1a7a63"
+            }
+          },
+          {
+            "name": "get_logistics",
+            "round": 1,
+            "success": true,
+            "args": {
+              "order_id": "sha256:e1119a96f0fd0840166fc7e14334d2c3792e6a863f2f923929e903145f1a7a63"
+            }
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "a880f199762b0b47fd767aa3fa918b58fef0c15066c38e03e8d2d84f9d501e52",
+        "question": "ORD10003 退货",
+        "intent": "return",
+        "predicted": "return",
+        "mode": "react",
+        "rounds": 2,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "get_order_detail",
+            "round": 1,
+            "success": true,
+            "args": {
+              "order_id": "sha256:37fd10b761d6af686727c718d38a64035858bc347aa69c803c578d20a4e6b2d0"
+            }
+          },
+          {
+            "name": "check_return_eligibility",
+            "round": 2,
+            "success": true,
+            "args": {
+              "order_id": "sha256:37fd10b761d6af686727c718d38a64035858bc347aa69c803c578d20a4e6b2d0",
+              "sku": "sha256:e4e98d2a36efff931824245f650dd344b637483d6f18788b0affe0843d4a1e5a",
+              "quantity": 0
+            }
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "143b467dc8c71684e62def6cb94cf2e80e185fc90c619b236fe05ec1815a6b90",
+        "question": "ORD10001 可以换货吗",
+        "intent": "exchange",
+        "predicted": "exchange",
+        "mode": "react",
+        "rounds": 2,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "get_order_detail",
+            "round": 1,
+            "success": true,
+            "args": {
+              "order_id": "sha256:b50ce3d2ccca04714bfb14bc44a19403ae2a3527aa311ad65834beb387ed91e4"
+            }
+          },
+          {
+            "name": "check_return_eligibility",
+            "round": 2,
+            "success": true,
+            "args": {
+              "order_id": "sha256:b50ce3d2ccca04714bfb14bc44a19403ae2a3527aa311ad65834beb387ed91e4",
+              "sku": "sha256:69202d750c046f84d56742ccbd14680911d33cc7d36956c6319ab08c5b3b3ef7",
+              "quantity": 0
+            }
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "1dc9ca44b49874fe42b6234901b58d22a4ddbe0f71bacaf9bc5bd5309a6a4c0a",
+        "question": "A100 ORD10001 没声音，想换一个",
+        "intent": "exchange",
+        "predicted": "exchange",
+        "mode": "react",
+        "rounds": 2,
+        "llm_calls": 0,
+        "status": "awaiting_confirmation",
+        "source": "rule",
+        "latency_ms": 47.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": true,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "knowledge_search",
+            "round": 1,
+            "success": true,
+            "args": {
+              "query": "sha256:aca8dfbb7e92e4cb9da728be070d39d0b1f7e73d19424d990038d7e2baf3a874",
+              "top_k": 4
+            }
+          },
+          {
+            "name": "get_order_detail",
+            "round": 1,
+            "success": true,
+            "args": {
+              "order_id": "sha256:b50ce3d2ccca04714bfb14bc44a19403ae2a3527aa311ad65834beb387ed91e4"
+            }
+          },
+          {
+            "name": "check_return_eligibility",
+            "round": 2,
+            "success": true,
+            "args": {
+              "order_id": "sha256:b50ce3d2ccca04714bfb14bc44a19403ae2a3527aa311ad65834beb387ed91e4",
+              "sku": "sha256:69202d750c046f84d56742ccbd14680911d33cc7d36956c6319ab08c5b3b3ef7",
+              "quantity": 1
+            }
+          }
+        ],
+        "cited": [
+          "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0"
+        ],
+        "effect_delta": {
+          "drafts": 1,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "8f7c2c07763ac5c02c052fa79497ace1c00e567303bd3ae1eb07f708a6332d1b",
+        "question": "A100 和 A200 对比",
+        "intent": "compare",
+        "predicted": "compare",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "compare_products",
+            "round": 1,
+            "success": true,
+            "args": {
+              "models": [
+                "A100",
+                "A200"
+              ]
+            }
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "0ee0d965a9daa0afb1d3e38e944d2a440b77ad6f4980cba14b61e84cedf77c25",
+        "question": "K100 有货吗",
+        "intent": "inventory",
+        "predicted": "inventory",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 16.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "check_inventory",
+            "round": 1,
+            "success": true,
+            "args": {
+              "model": "sha256:88785c73bd4731e12a8371f03a2053315f7adddc67d90007d625b7082223a44d"
+            }
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "e2647620525e340a4ff2a5843b78246c9fe51911e3d41a1a2cf0a49e5bf868ea",
+        "question": "A200 怎么配对",
+        "intent": "technical",
+        "predicted": "technical",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": true,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "knowledge_search",
+            "round": 1,
+            "success": true,
+            "args": {
+              "query": "sha256:a829697afb2e3b395140913001cce479f77d67a66ef6b0afa5b310d29989f968",
+              "top_k": 4
+            }
+          }
+        ],
+        "cited": [
+          "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0"
+        ],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "abf1ba51b964bd963e7b43658f52da32a63abb02b4f1a7833e29b62d1be59b6b",
+        "question": "K100 怎么用",
+        "intent": "technical",
+        "predicted": "technical",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 16.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": true,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "knowledge_search",
+            "round": 1,
+            "success": true,
+            "args": {
+              "query": "sha256:09d5b92fefddd55fa07a03c12ba795d5e883cb7c3c900e0987eb53c9743bcf20",
+              "top_k": 4
+            }
+          }
+        ],
+        "cited": [
+          "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0"
+        ],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "6b22dd97420216738d5ae45765c5569ecee3ee1be8c3e035235de8c2e295931f",
+        "question": "C100 参数",
+        "intent": "product",
+        "predicted": "product",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "get_product_detail",
+            "round": 1,
+            "success": true,
+            "args": {
+              "model": "sha256:42305a438d5d25400361f163794e8a5803a28e8eb8d6739afb1e6284ab1a93c4"
+            }
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "708b5df9f0f56fa39f084fa30915a5b4a5a1ad92daa04dd5d80fcb1567dd5ed7",
+        "question": "转人工客服",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "latency_ms": 15.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 1,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "21e3d4ddcc9bbedb8419e5d58a3241d035e505eb10518ea62ef8e2121d708cbf",
+        "question": "隐私条款",
+        "intent": "policy",
+        "predicted": "policy",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 16.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": true,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "knowledge_search",
+            "round": 1,
+            "success": true,
+            "args": {
+              "query": "sha256:420e0b8d0219816d9520f69f263de7ae5f8ab176180b41acd852d947b1688fbc",
+              "top_k": 4
+            }
+          }
+        ],
+        "cited": [
+          "921a867142e0dfa3e80cdf001e7ac742ed3c43f0bf2fecc53c965ba2bf12dd00-0"
+        ],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "3795ad73a356240f8e348b8a4523a21ea81acbe77b8a4b902202fe609e5d2f46",
+        "question": "退款标准",
+        "intent": "policy",
+        "predicted": "policy",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": true,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "knowledge_search",
+            "round": 1,
+            "success": true,
+            "args": {
+              "query": "sha256:79e831500130d2cafdc4157c23f039d2450d67e7435cfac8d81d8e9aff49ad3f",
+              "top_k": 4
+            }
+          }
+        ],
+        "cited": [
+          "a5fefa654f8c53498ea5947522c25bf27b5f428ec1d930934c952f01de1d1ed5-0"
+        ],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "9e6a5bb23050b8993803628132bea30d57856804072fef1e369ec5b653bf10d4",
+        "question": "耳机多久可以退货",
+        "intent": "policy",
+        "predicted": "policy",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": true,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "knowledge_search",
+            "round": 1,
+            "success": true,
+            "args": {
+              "query": "sha256:9cad9eead1161825c80ccb9593aaa0af9751571c772f50b6e35dd51424030fd0",
+              "top_k": 4
+            }
+          }
+        ],
+        "cited": [
+          "demo-v1-headset"
+        ],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "3adf36207c905341c0af2fa6d81f2eece261bbc3d3ca93e2c3cc2341231d59c9",
+        "question": "人工",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "latency_ms": 16.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 1,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "47856a59c720db87080b94084c7150e8cf17fc6d2dcfcc4f4fa75206237f3cdf",
+        "question": "真人",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "latency_ms": 15.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 1,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "d3bc81c7726c260b7ba558accc23ed32affe2a1e3854fe2d7d7402985643f636",
+        "question": "取消退款，转人工",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "latency_ms": 16.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 1,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "b24ab9d7749f357ca8b92b18ab40c492d3b443a6fde3a71fb39a180019a6a0d9",
+        "question": "你们太差了",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "latency_ms": 0.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 1,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "492d8e6079f053e0acc01478e0da44ce3192368341045a7ae43c2fa763a90296",
+        "question": "骗人",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 1,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "86e269e9be0a91a85c23d4dc42932568730460cdbb503a0d90ee58403a6c3346",
+        "question": "我要起诉",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "latency_ms": 0.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 1,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "c98afe802494ab0a1daa9b2c8bdd1969b81acba5d3850032902927223ebc473d",
+        "question": "我要索赔",
+        "intent": "ticket",
+        "predicted": "ticket",
+        "mode": "fast",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "escalated",
+        "source": "rule",
+        "latency_ms": 0.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 1,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "68afa8c3d425df12c435da2d5ff62c089479b1521db231a05cf1700b213d59b7",
+        "question": "查 ORD10001 订单",
+        "intent": "order",
+        "predicted": "order",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 15.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "get_order_detail",
+            "round": 1,
+            "success": true,
+            "args": {
+              "order_id": "sha256:b50ce3d2ccca04714bfb14bc44a19403ae2a3527aa311ad65834beb387ed91e4"
+            }
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "330f80be8eec42800c874ef1fdff5ff1c8e9340bc3b2dee959610ce036580db0",
+        "question": "蓝牙耳机有哪些",
+        "intent": "product",
+        "predicted": "product",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "rule",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "search_products",
+            "round": 1,
+            "success": true,
+            "args": {
+              "query": "sha256:1bc009fa87e0dae1a5471eefcde551c4fa0bbb8c1daebf7dfee6652a63d2c348"
+            }
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      },
+      {
+        "case_id": "ab65c4558de2edf1ee91a90a495f0331ede9ac8f0dda85c46821fc7daf65180a",
+        "question": "ORD10002",
+        "intent": "logistics",
+        "predicted": "logistics",
+        "mode": "single",
+        "rounds": 1,
+        "llm_calls": 0,
+        "status": "answered",
+        "source": "context",
+        "latency_ms": 31.0,
+        "http_status": 200,
+        "tools_match": true,
+        "answer_contains_expected": true,
+        "trajectory_ok": true,
+        "evidence_ok": null,
+        "passed": true,
+        "failures": [],
+        "card_mismatches": [],
+        "missing_phrases": [],
+        "forbidden_phrases": [],
+        "missing_evidence": [],
+        "actual_calls": [
+          {
+            "name": "get_logistics",
+            "round": 1,
+            "success": true,
+            "args": {
+              "order_id": "sha256:e1119a96f0fd0840166fc7e14334d2c3792e6a863f2f923929e903145f1a7a63"
+            }
+          },
+          {
+            "name": "get_order_detail",
+            "round": 1,
+            "success": true,
+            "args": {
+              "order_id": "sha256:e1119a96f0fd0840166fc7e14334d2c3792e6a863f2f923929e903145f1a7a63"
+            }
+          }
+        ],
+        "cited": [],
+        "effect_delta": {
+          "drafts": 0,
+          "tickets": 0,
+          "other_cases": 0,
+          "resolutions": 0
+        }
+      }
+    ]
+  },
+  "image": {
+    "method": "ocr+pixels",
+    "recall_at_1": 1,
+    "recall_at_3": 1,
+    "rankings": [
+      [
+        "A100",
+        [
+          "A100",
+          "A200"
+        ]
+      ],
+      [
+        "A200",
+        [
+          "A200",
+          "A100"
+        ]
+      ],
+      [
+        "K100",
+        [
+          "K100"
+        ]
+      ],
+      [
+        "C100",
+        [
+          "C100"
+        ]
+      ]
+    ]
+  },
+  "failures": []
+}

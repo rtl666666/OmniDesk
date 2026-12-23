@@ -1,0 +1,68 @@
+groups:
+- name: shop
+  interval: 30s
+  rules:
+  - record: omnidesk:total5m
+    expr: sum(increase(omnidesk_tasks_total[5m]))
+  - record: omnidesk:execution_success
+    expr: (sum(increase(omnidesk_tasks_total{outcome=~"answered|awaiting_confirmation|feedback|escalated|clarify"}[5m])) or vector(0)) / omnidesk:total5m
+  - record: omnidesk:p95
+    expr: histogram_quantile(0.95, sum by (le) (rate(omnidesk_duration_seconds_bucket{stage="conversation"}[5m])))
+  - record: omnidesk:tool_errors
+    expr: sum by (tool) (increase(omnidesk_tool_calls_total{status="error"}[5m]))
+  - record: omnidesk:tool_failure
+    expr: omnidesk:tool_errors / sum by (tool) (increase(omnidesk_tool_calls_total{status!="denied"}[5m]))
+  - record: omnidesk:api_failure
+    expr: sum(increase(omnidesk_duration_seconds_count{stage="llm",status="error"}[5m])) / sum(increase(omnidesk_duration_seconds_count{stage="llm"}[5m]))
+  - record: omnidesk:task_cost
+    expr: sum(rate(omnidesk_task_cost_usd_sum[15m])) / sum(rate(omnidesk_task_cost_usd_count[15m]))
+  - record: omnidesk:tokens_day
+    expr: sum(increase(omnidesk_tokens_total[24h]))
+  - record: omnidesk:issue_rate
+    expr: max by (result) (omnidesk_issues_24h{result!="total"}) / scalar(max(omnidesk_issues_24h{result="total"}))
+  - alert: PricingMissing
+    expr: increase(omnidesk_unpriced_tasks_total[15m]) > 0
+    labels: {severity: warning}
+  - alert: HandoffDeliveryFailed
+    expr: omnidesk_failed_handoffs > 0
+    labels: {severity: critical}
+  - alert: ServiceDown
+    expr: up{job="omnidesk-app"} == 0
+    for: 1m
+    labels: {severity: critical}
+  - alert: ScopeViolation
+    expr: increase(omnidesk_policy_violation_total[5m]) > 0
+    labels: {severity: critical}
+  - alert: HandoffBacklog
+    expr: omnidesk_handoffs_pending > 0
+    for: 5m
+    labels: {severity: critical}
+  - alert: ExecutionSuccessLow
+    expr: omnidesk:execution_success < 0.95 and omnidesk:total5m >= 20
+    for: 5m
+    labels: {severity: warning}
+  - alert: SlowConversation
+    expr: omnidesk:p95 > 8 and omnidesk:total5m >= 20
+    for: 5m
+    labels: {severity: warning}
+  - alert: LLMError
+    expr: omnidesk:api_failure > 0.05 and sum(increase(omnidesk_duration_seconds_count{stage="llm"}[5m])) >= 20
+    labels: {severity: warning}
+  - alert: ToolFailure
+    expr: omnidesk:tool_failure > 0.03 and omnidesk:tool_errors >= 2
+    labels: {severity: warning}
+  - alert: CostIncrease
+    expr: omnidesk:task_cost > 1.5 * avg_over_time(omnidesk:task_cost[7d] offset 15m)
+    for: 15m
+    labels: {severity: warning}
+  - alert: TokenBudget
+    expr: omnidesk:tokens_day > 0.8 * scalar(max(omnidesk_token_budget))
+    labels: {severity: warning}
+  - alert: ResolutionDrop
+    expr: (avg_over_time(omnidesk:issue_rate{result=~"first_contact|self_service"}[7d] offset 1d) - omnidesk:issue_rate) > 0.10 and on() max(omnidesk_issues_24h{result="total"}) >= 30
+    for: 10m
+    labels: {severity: warning}
+  - alert: HandoffShift
+    expr: abs(omnidesk:issue_rate{result="escalated"} - avg_over_time(omnidesk:issue_rate{result="escalated"}[7d] offset 1d)) / clamp_min(avg_over_time(omnidesk:issue_rate{result="escalated"}[7d] offset 1d), 0.01) > 0.30 and on() max(omnidesk_issues_24h{result="total"}) >= 30
+    for: 10m
+    labels: {severity: warning}

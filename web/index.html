@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OmniDesk · 数码商城服务中心</title><link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+<header><div class="brand"><i>O</i> OmniDesk <span>数码商城服务中心</span></div><nav id="account">多模态客服 · 演示商城</nav></header>
+<main>
+<section id="welcome">
+<div class="hero"><small>OmniDesk &nbsp; / &nbsp; 数码服务台</small><h1>从选购到售后，<br>随时为你解答。</h1><p>对比商品参数，拍照查询型号，跟进订单和退换货。</p><div class="shelf"><img src="/catalog/A100.png" alt="云声耳机"><img src="/catalog/K100.png" alt="雾凇键盘"><img src="/catalog/C100.png" alt="轻旅充电器"></div></div>
+<form class="panel login" id="login"><h2>登录服务中心</h2><p>使用模拟商城或客服账号</p>
+<label>账号<input id="username" autocomplete="username" value="buyer" required></label>
+<label>密码<input type="password" id="password" autocomplete="current-password" required minlength="10"></label>
+<button class="primary">进入工作区 →</button><small>模拟订单与售后，仅供演示和测试</small></form>
+</section>
+<section id="desk" hidden>
+<aside class="panel"><small id="role"></small><h2 id="identity"></h2><div id="menu"></div><hr><p>业务数据来自模拟商城，提交售后不会产生真实扣款或退款。</p></aside>
+<article class="panel"><div id="top"></div><div id="feed" aria-live="polite"></div>
+<form id="composer" hidden><div id="attachment"></div><div class="row"><label class="pick" title="添加图片">＋ 图片<input hidden id="photo" type="file" accept="image/png,image/jpeg,image/webp"></label><input id="message" placeholder="输入问题、商品型号或订单号…" maxlength="3000" autocomplete="off"><button class="primary">发送 ↑</button></div><label class="consent"><input type="checkbox" id="consent"> 允许将本次图片交给已配置的外部视觉模型分析</label></form>
+</article></section>
+</main><div id="toast" hidden role="alert"></div>
+<script type="module" src="/assets/app.js"></script></body></html>

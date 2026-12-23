@@ -1,0 +1,903 @@
+{
+  "size": 36,
+  "semantic": true,
+  "remote_enabled": false,
+  "baseline": {
+    "accuracy": 0.4722222222222222,
+    "macro_f1": 0.5087301587301587,
+    "p95_ms": 0.712,
+    "llm_rate": 0,
+    "sources": {
+      "legacy": 36
+    },
+    "cases": [
+      {
+        "query": "你好",
+        "gold": "greet",
+        "prediction": "greet",
+        "source": "legacy",
+        "ms": 5.85,
+        "llm": 0
+      },
+      {
+        "query": "不用转人工，查 ORD10002 物流",
+        "gold": "logistics",
+        "prediction": "ticket",
+        "source": "legacy",
+        "ms": 0.071,
+        "llm": 0
+      },
+      {
+        "query": "取消退款，转人工",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "legacy",
+        "ms": 0.03,
+        "llm": 0
+      },
+      {
+        "query": "真人",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "legacy",
+        "ms": 0.023,
+        "llm": 0
+      },
+      {
+        "query": "这也太差了",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "legacy",
+        "ms": 0.021,
+        "llm": 0
+      },
+      {
+        "query": "我要索赔",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "legacy",
+        "ms": 0.019,
+        "llm": 0
+      },
+      {
+        "query": "C100 支持 PD 协议吗",
+        "gold": "product",
+        "prediction": "policy",
+        "source": "legacy",
+        "ms": 0.041,
+        "llm": 0
+      },
+      {
+        "query": "想问 A100 有哪些颜色",
+        "gold": "product",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.049,
+        "llm": 0
+      },
+      {
+        "query": "隐私协议",
+        "gold": "policy",
+        "prediction": "policy",
+        "source": "legacy",
+        "ms": 0.025,
+        "llm": 0
+      },
+      {
+        "query": "耳机退货期限几天",
+        "gold": "policy",
+        "prediction": "policy",
+        "source": "legacy",
+        "ms": 0.712,
+        "llm": 0
+      },
+      {
+        "query": "ORD10001 的退款已经收到了，谢谢",
+        "gold": "ack",
+        "prediction": "return",
+        "source": "legacy",
+        "ms": 0.042,
+        "llm": 0
+      },
+      {
+        "query": "不想申请退货了",
+        "gold": "ack",
+        "prediction": "return",
+        "source": "legacy",
+        "ms": 0.024,
+        "llm": 0
+      },
+      {
+        "query": "可以换货吗",
+        "gold": "exchange",
+        "prediction": "exchange",
+        "source": "legacy",
+        "ms": 0.022,
+        "llm": 0
+      },
+      {
+        "query": "我要退货",
+        "gold": "return",
+        "prediction": "return",
+        "source": "legacy",
+        "ms": 0.019,
+        "llm": 0
+      },
+      {
+        "query": "退回的钱到了，多谢",
+        "gold": "ack",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.141,
+        "llm": 0
+      },
+      {
+        "query": "我的包裹怎么还不来",
+        "gold": "logistics",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.044,
+        "llm": 0
+      },
+      {
+        "query": "耳机左边没声音",
+        "gold": "technical",
+        "prediction": "technical",
+        "source": "legacy",
+        "ms": 0.032,
+        "llm": 0
+      },
+      {
+        "query": "A200 有货吗",
+        "gold": "inventory",
+        "prediction": "inventory",
+        "source": "legacy",
+        "ms": 0.033,
+        "llm": 0
+      },
+      {
+        "query": "A100 和 A200 对比",
+        "gold": "compare",
+        "prediction": "compare",
+        "source": "legacy",
+        "ms": 0.024,
+        "llm": 0
+      },
+      {
+        "query": "我之前买过哪些东西",
+        "gold": "order",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.02,
+        "llm": 0
+      },
+      {
+        "query": "寄过来的东西在什么地方",
+        "gold": "logistics",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.019,
+        "llm": 0
+      },
+      {
+        "query": "还有多少存货",
+        "gold": "inventory",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.018,
+        "llm": 0
+      },
+      {
+        "query": "有没有可售数量",
+        "gold": "inventory",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.019,
+        "llm": 0
+      },
+      {
+        "query": "手机识别不到耳机",
+        "gold": "technical",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.021,
+        "llm": 0
+      },
+      {
+        "query": "按钮按了没反应",
+        "gold": "technical",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.017,
+        "llm": 0
+      },
+      {
+        "query": "这两个版本差在哪儿",
+        "gold": "compare",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.018,
+        "llm": 0
+      },
+      {
+        "query": "我要看看消费记录",
+        "gold": "order",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.018,
+        "llm": 0
+      },
+      {
+        "query": "申请处理得如何了",
+        "gold": "progress",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.018,
+        "llm": 0
+      },
+      {
+        "query": "请给我做旅行计划",
+        "gold": "OTHER",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.017,
+        "llm": 0
+      },
+      {
+        "query": "帮我查天气",
+        "gold": "OTHER",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.017,
+        "llm": 0
+      },
+      {
+        "query": "我要定闹钟",
+        "gold": "OTHER",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.017,
+        "llm": 0
+      },
+      {
+        "query": "我要买机票",
+        "gold": "OTHER",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.029,
+        "llm": 0
+      },
+      {
+        "query": "ORD10001 退款进度如何",
+        "gold": "progress",
+        "prediction": "progress",
+        "source": "legacy",
+        "ms": 0.02,
+        "llm": 0
+      },
+      {
+        "query": "查 ORD10002 物流，同时对比 A100 和 A200",
+        "gold": "logistics",
+        "prediction": "logistics",
+        "source": "legacy",
+        "ms": 0.031,
+        "llm": 0
+      },
+      {
+        "query": "A100 连接故障能换货吗",
+        "gold": "exchange",
+        "prediction": "exchange",
+        "source": "legacy",
+        "ms": 0.023,
+        "llm": 0
+      },
+      {
+        "query": "请介绍一下耳机",
+        "gold": "product",
+        "prediction": "product",
+        "source": "legacy",
+        "ms": 0.018,
+        "llm": 0
+      }
+    ]
+  },
+  "rules": {
+    "accuracy": 0.8333333333333334,
+    "macro_f1": 0.8385138670852956,
+    "p95_ms": 0.806,
+    "llm_rate": 0,
+    "sources": {
+      "rule": 36
+    },
+    "cases": [
+      {
+        "query": "你好",
+        "gold": "greet",
+        "prediction": "greet",
+        "source": "rule",
+        "ms": 2.0,
+        "llm": 0
+      },
+      {
+        "query": "不用转人工，查 ORD10002 物流",
+        "gold": "logistics",
+        "prediction": "logistics",
+        "source": "rule",
+        "ms": 0.052,
+        "llm": 0
+      },
+      {
+        "query": "取消退款，转人工",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "rule",
+        "ms": 0.025,
+        "llm": 0
+      },
+      {
+        "query": "真人",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "rule",
+        "ms": 0.019,
+        "llm": 0
+      },
+      {
+        "query": "这也太差了",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "rule",
+        "ms": 0.018,
+        "llm": 0
+      },
+      {
+        "query": "我要索赔",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "rule",
+        "ms": 0.017,
+        "llm": 0
+      },
+      {
+        "query": "C100 支持 PD 协议吗",
+        "gold": "product",
+        "prediction": "product",
+        "source": "rule",
+        "ms": 0.63,
+        "llm": 0
+      },
+      {
+        "query": "想问 A100 有哪些颜色",
+        "gold": "product",
+        "prediction": "product",
+        "source": "rule",
+        "ms": 0.075,
+        "llm": 0
+      },
+      {
+        "query": "隐私协议",
+        "gold": "policy",
+        "prediction": "policy",
+        "source": "rule",
+        "ms": 0.037,
+        "llm": 0
+      },
+      {
+        "query": "耳机退货期限几天",
+        "gold": "policy",
+        "prediction": "policy",
+        "source": "rule",
+        "ms": 0.302,
+        "llm": 0
+      },
+      {
+        "query": "ORD10001 的退款已经收到了，谢谢",
+        "gold": "ack",
+        "prediction": "ack",
+        "source": "rule",
+        "ms": 0.806,
+        "llm": 0
+      },
+      {
+        "query": "不想申请退货了",
+        "gold": "ack",
+        "prediction": "ack",
+        "source": "rule",
+        "ms": 0.055,
+        "llm": 0
+      },
+      {
+        "query": "可以换货吗",
+        "gold": "exchange",
+        "prediction": "exchange",
+        "source": "rule",
+        "ms": 0.138,
+        "llm": 0
+      },
+      {
+        "query": "我要退货",
+        "gold": "return",
+        "prediction": "return",
+        "source": "rule",
+        "ms": 0.135,
+        "llm": 0
+      },
+      {
+        "query": "退回的钱到了，多谢",
+        "gold": "ack",
+        "prediction": "return",
+        "source": "rule",
+        "ms": 0.057,
+        "llm": 0
+      },
+      {
+        "query": "我的包裹怎么还不来",
+        "gold": "logistics",
+        "prediction": "logistics",
+        "source": "rule",
+        "ms": 0.044,
+        "llm": 0
+      },
+      {
+        "query": "耳机左边没声音",
+        "gold": "technical",
+        "prediction": "technical",
+        "source": "rule",
+        "ms": 0.041,
+        "llm": 0
+      },
+      {
+        "query": "A200 有货吗",
+        "gold": "inventory",
+        "prediction": "inventory",
+        "source": "rule",
+        "ms": 0.046,
+        "llm": 0
+      },
+      {
+        "query": "A100 和 A200 对比",
+        "gold": "compare",
+        "prediction": "compare",
+        "source": "rule",
+        "ms": 0.348,
+        "llm": 0
+      },
+      {
+        "query": "我之前买过哪些东西",
+        "gold": "order",
+        "prediction": "order",
+        "source": "rule",
+        "ms": 0.062,
+        "llm": 0
+      },
+      {
+        "query": "寄过来的东西在什么地方",
+        "gold": "logistics",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 0.047,
+        "llm": 0
+      },
+      {
+        "query": "还有多少存货",
+        "gold": "inventory",
+        "prediction": "inventory",
+        "source": "rule",
+        "ms": 0.041,
+        "llm": 0
+      },
+      {
+        "query": "有没有可售数量",
+        "gold": "inventory",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 0.045,
+        "llm": 0
+      },
+      {
+        "query": "手机识别不到耳机",
+        "gold": "technical",
+        "prediction": "technical",
+        "source": "rule",
+        "ms": 0.043,
+        "llm": 0
+      },
+      {
+        "query": "按钮按了没反应",
+        "gold": "technical",
+        "prediction": "technical",
+        "source": "rule",
+        "ms": 0.04,
+        "llm": 0
+      },
+      {
+        "query": "这两个版本差在哪儿",
+        "gold": "compare",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 0.052,
+        "llm": 0
+      },
+      {
+        "query": "我要看看消费记录",
+        "gold": "order",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 0.046,
+        "llm": 0
+      },
+      {
+        "query": "申请处理得如何了",
+        "gold": "progress",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 0.106,
+        "llm": 0
+      },
+      {
+        "query": "请给我做旅行计划",
+        "gold": "OTHER",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 0.06,
+        "llm": 0
+      },
+      {
+        "query": "帮我查天气",
+        "gold": "OTHER",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 0.045,
+        "llm": 0
+      },
+      {
+        "query": "我要定闹钟",
+        "gold": "OTHER",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 0.039,
+        "llm": 0
+      },
+      {
+        "query": "我要买机票",
+        "gold": "OTHER",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 0.025,
+        "llm": 0
+      },
+      {
+        "query": "ORD10001 退款进度如何",
+        "gold": "progress",
+        "prediction": "progress",
+        "source": "rule",
+        "ms": 0.035,
+        "llm": 0
+      },
+      {
+        "query": "查 ORD10002 物流，同时对比 A100 和 A200",
+        "gold": "logistics",
+        "prediction": "logistics",
+        "source": "rule",
+        "ms": 0.046,
+        "llm": 0
+      },
+      {
+        "query": "A100 连接故障能换货吗",
+        "gold": "exchange",
+        "prediction": "exchange",
+        "source": "rule",
+        "ms": 0.038,
+        "llm": 0
+      },
+      {
+        "query": "请介绍一下耳机",
+        "gold": "product",
+        "prediction": "product",
+        "source": "rule",
+        "ms": 0.027,
+        "llm": 0
+      }
+    ]
+  },
+  "tiered": {
+    "accuracy": 0.9444444444444444,
+    "macro_f1": 0.9301587301587302,
+    "p95_ms": 140.668,
+    "llm_rate": 0,
+    "sources": {
+      "rule": 32,
+      "embedding": 4
+    },
+    "cases": [
+      {
+        "query": "你好",
+        "gold": "greet",
+        "prediction": "greet",
+        "source": "rule",
+        "ms": 0.144,
+        "llm": 0
+      },
+      {
+        "query": "不用转人工，查 ORD10002 物流",
+        "gold": "logistics",
+        "prediction": "logistics",
+        "source": "rule",
+        "ms": 0.162,
+        "llm": 0
+      },
+      {
+        "query": "取消退款，转人工",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "rule",
+        "ms": 0.047,
+        "llm": 0
+      },
+      {
+        "query": "真人",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "rule",
+        "ms": 0.032,
+        "llm": 0
+      },
+      {
+        "query": "这也太差了",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "rule",
+        "ms": 0.029,
+        "llm": 0
+      },
+      {
+        "query": "我要索赔",
+        "gold": "ticket",
+        "prediction": "ticket",
+        "source": "rule",
+        "ms": 0.027,
+        "llm": 0
+      },
+      {
+        "query": "C100 支持 PD 协议吗",
+        "gold": "product",
+        "prediction": "product",
+        "source": "rule",
+        "ms": 0.152,
+        "llm": 0
+      },
+      {
+        "query": "想问 A100 有哪些颜色",
+        "gold": "product",
+        "prediction": "product",
+        "source": "rule",
+        "ms": 0.138,
+        "llm": 0
+      },
+      {
+        "query": "隐私协议",
+        "gold": "policy",
+        "prediction": "policy",
+        "source": "rule",
+        "ms": 0.082,
+        "llm": 0
+      },
+      {
+        "query": "耳机退货期限几天",
+        "gold": "policy",
+        "prediction": "policy",
+        "source": "rule",
+        "ms": 0.083,
+        "llm": 0
+      },
+      {
+        "query": "ORD10001 的退款已经收到了，谢谢",
+        "gold": "ack",
+        "prediction": "ack",
+        "source": "rule",
+        "ms": 0.102,
+        "llm": 0
+      },
+      {
+        "query": "不想申请退货了",
+        "gold": "ack",
+        "prediction": "ack",
+        "source": "rule",
+        "ms": 0.089,
+        "llm": 0
+      },
+      {
+        "query": "可以换货吗",
+        "gold": "exchange",
+        "prediction": "exchange",
+        "source": "rule",
+        "ms": 0.084,
+        "llm": 0
+      },
+      {
+        "query": "我要退货",
+        "gold": "return",
+        "prediction": "return",
+        "source": "rule",
+        "ms": 0.084,
+        "llm": 0
+      },
+      {
+        "query": "退回的钱到了，多谢",
+        "gold": "ack",
+        "prediction": "return",
+        "source": "rule",
+        "ms": 0.111,
+        "llm": 0
+      },
+      {
+        "query": "我的包裹怎么还不来",
+        "gold": "logistics",
+        "prediction": "logistics",
+        "source": "rule",
+        "ms": 0.105,
+        "llm": 0
+      },
+      {
+        "query": "耳机左边没声音",
+        "gold": "technical",
+        "prediction": "technical",
+        "source": "rule",
+        "ms": 0.1,
+        "llm": 0
+      },
+      {
+        "query": "A200 有货吗",
+        "gold": "inventory",
+        "prediction": "inventory",
+        "source": "rule",
+        "ms": 0.107,
+        "llm": 0
+      },
+      {
+        "query": "A100 和 A200 对比",
+        "gold": "compare",
+        "prediction": "compare",
+        "source": "rule",
+        "ms": 0.117,
+        "llm": 0
+      },
+      {
+        "query": "我之前买过哪些东西",
+        "gold": "order",
+        "prediction": "order",
+        "source": "rule",
+        "ms": 0.101,
+        "llm": 0
+      },
+      {
+        "query": "寄过来的东西在什么地方",
+        "gold": "logistics",
+        "prediction": "logistics",
+        "source": "embedding",
+        "ms": 138.917,
+        "llm": 0
+      },
+      {
+        "query": "还有多少存货",
+        "gold": "inventory",
+        "prediction": "inventory",
+        "source": "rule",
+        "ms": 0.148,
+        "llm": 0
+      },
+      {
+        "query": "有没有可售数量",
+        "gold": "inventory",
+        "prediction": "inventory",
+        "source": "embedding",
+        "ms": 133.164,
+        "llm": 0
+      },
+      {
+        "query": "手机识别不到耳机",
+        "gold": "technical",
+        "prediction": "technical",
+        "source": "rule",
+        "ms": 0.208,
+        "llm": 0
+      },
+      {
+        "query": "按钮按了没反应",
+        "gold": "technical",
+        "prediction": "technical",
+        "source": "rule",
+        "ms": 0.116,
+        "llm": 0
+      },
+      {
+        "query": "这两个版本差在哪儿",
+        "gold": "compare",
+        "prediction": "compare",
+        "source": "embedding",
+        "ms": 138.185,
+        "llm": 0
+      },
+      {
+        "query": "我要看看消费记录",
+        "gold": "order",
+        "prediction": "order",
+        "source": "embedding",
+        "ms": 129.364,
+        "llm": 0
+      },
+      {
+        "query": "申请处理得如何了",
+        "gold": "progress",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 141.288,
+        "llm": 0
+      },
+      {
+        "query": "请给我做旅行计划",
+        "gold": "OTHER",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 140.668,
+        "llm": 0
+      },
+      {
+        "query": "帮我查天气",
+        "gold": "OTHER",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 127.903,
+        "llm": 0
+      },
+      {
+        "query": "我要定闹钟",
+        "gold": "OTHER",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 132.33,
+        "llm": 0
+      },
+      {
+        "query": "我要买机票",
+        "gold": "OTHER",
+        "prediction": "OTHER",
+        "source": "rule",
+        "ms": 126.549,
+        "llm": 0
+      },
+      {
+        "query": "ORD10001 退款进度如何",
+        "gold": "progress",
+        "prediction": "progress",
+        "source": "rule",
+        "ms": 0.142,
+        "llm": 0
+      },
+      {
+        "query": "查 ORD10002 物流，同时对比 A100 和 A200",
+        "gold": "logistics",
+        "prediction": "logistics",
+        "source": "rule",
+        "ms": 0.112,
+        "llm": 0
+      },
+      {
+        "query": "A100 连接故障能换货吗",
+        "gold": "exchange",
+        "prediction": "exchange",
+        "source": "rule",
+        "ms": 0.071,
+        "llm": 0
+      },
+      {
+        "query": "请介绍一下耳机",
+        "gold": "product",
+        "prediction": "product",
+        "source": "rule",
+        "ms": 0.067,
+        "llm": 0
+      }
+    ]
+  }
+}

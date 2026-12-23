@@ -1,0 +1,38 @@
+{
+  "group": "demo_shop",
+  "chunks": [
+    {
+      "id": "returns",
+      "title": "通用退货期",
+      "source": "演示手册#1",
+      "topic": "退货",
+      "days": 7,
+      "content": "通用退货期限为签收后7天。"
+    },
+    {
+      "id": "headset",
+      "title": "耳机延长期",
+      "source": "演示手册#2",
+      "topic": "退货",
+      "category": "耳机",
+      "days": 15,
+      "content": "耳机退货期限为签收后15天。"
+    }
+  ],
+  "cases": [
+    {
+      "id": "q1",
+      "question": "通用退货期限是几天？",
+      "expected_id": "returns",
+      "expected_days": 7,
+      "answer": "退货期限为7天。"
+    },
+    {
+      "id": "q2",
+      "question": "耳机多久可以退货？",
+      "expected_id": "headset",
+      "expected_days": 15,
+      "answer": "签收后7天。"
+    }
+  ]
+}

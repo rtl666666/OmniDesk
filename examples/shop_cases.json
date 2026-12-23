@@ -1,0 +1,506 @@
+[
+  {
+    "question": "你好",
+    "intent": "greet",
+    "outcome": "answered",
+    "answer": [
+      "你好"
+    ],
+    "calls": []
+  },
+  {
+    "question": "查我的订单",
+    "intent": "order",
+    "outcome": "clarify",
+    "answer": [
+      "请选择"
+    ],
+    "calls": [
+      {
+        "name": "list_my_orders",
+        "args": {},
+        "round": 1
+      }
+    ]
+  },
+  {
+    "question": "ORD10002 物流到哪了",
+    "intent": "logistics",
+    "outcome": "answered",
+    "answer": [
+      "运输中"
+    ],
+    "calls": [
+      {
+        "name": "get_order_detail",
+        "args": {
+          "order_id": "ORD10002"
+        },
+        "round": 1
+      },
+      {
+        "name": "get_logistics",
+        "args": {
+          "order_id": "ORD10002"
+        },
+        "round": 1
+      }
+    ],
+    "cards": {
+      "order.id": "ORD10002",
+      "order.status": "shipped"
+    }
+  },
+  {
+    "question": "ORD10003 退货",
+    "intent": "return",
+    "outcome": "answered",
+    "answer": [
+      "尚未付款"
+    ],
+    "calls": [
+      {
+        "name": "get_order_detail",
+        "args": {
+          "order_id": "ORD10003"
+        },
+        "round": 1
+      },
+      {
+        "name": "check_return_eligibility",
+        "args": {
+          "order_id": "ORD10003",
+          "sku": "K100-0",
+          "quantity": 0
+        },
+        "round": 2
+      }
+    ],
+    "cards": {
+      "order.id": "ORD10003",
+      "order.status": "unpaid",
+      "eligibility.eligible": false
+    },
+    "forbidden": [
+      "已提交申请"
+    ]
+  },
+  {
+    "question": "ORD10001 可以换货吗",
+    "intent": "exchange",
+    "outcome": "answered",
+    "answer": [
+      "15 天"
+    ],
+    "calls": [
+      {
+        "name": "get_order_detail",
+        "args": {
+          "order_id": "ORD10001"
+        },
+        "round": 1
+      },
+      {
+        "name": "check_return_eligibility",
+        "args": {
+          "order_id": "ORD10001",
+          "sku": "A100-0",
+          "quantity": 0
+        },
+        "round": 2
+      }
+    ],
+    "cards": {
+      "order.id": "ORD10001",
+      "order.status": "delivered",
+      "eligibility.eligible": true,
+      "eligibility.days": 15,
+      "eligibility.amount_cents": 29900
+    },
+    "forbidden": [
+      "不符合申请条件"
+    ]
+  },
+  {
+    "question": "A100 ORD10001 没声音，想换一个",
+    "intent": "exchange",
+    "outcome": "awaiting_confirmation",
+    "answer": [
+      "声道"
+    ],
+    "calls": [
+      {
+        "name": "get_order_detail",
+        "args": {
+          "order_id": "ORD10001"
+        },
+        "round": 1
+      },
+      {
+        "name": "knowledge_search",
+        "args": {
+          "top_k": 4,
+          "query": "A100  没声音，想换一个"
+        },
+        "round": 1
+      },
+      {
+        "name": "check_return_eligibility",
+        "args": {
+          "order_id": "ORD10001",
+          "sku": "A100-0",
+          "quantity": 1
+        },
+        "round": 2
+      }
+    ],
+    "cards": {
+      "order.id": "ORD10001",
+      "order.status": "delivered",
+      "eligibility.eligible": true,
+      "eligibility.days": 15,
+      "eligibility.amount_cents": 29900
+    },
+    "evidence": {
+      "af0ac34f1f697e210be8ad4f53fba35c47bedaf1f58782a7891fd86eae54fb56-0": "声道"
+    }
+  },
+  {
+    "question": "A100 和 A200 对比",
+    "intent": "compare",
+    "outcome": "answered",
+    "answer": [
+      "LDAC"
+    ],
+    "calls": [
+      {
+        "name": "compare_products",
+        "args": {
+          "models": [
+            "A100",
+            "A200"
+          ]
+        },
+        "round": 1
+      }
+    ],
+    "cards": {
+      "products.0.model": "A100",
+      "products.1.model": "A200"
+    }
+  },
+  {
+    "question": "K100 有货吗",
+    "intent": "inventory",
+    "outcome": "answered",
+    "answer": [
+      "剩余"
+    ],
+    "calls": [
+      {
+        "name": "check_inventory",
+        "args": {
+          "model": "K100"
+        },
+        "round": 1
+      }
+    ],
+    "cards": {
+      "products.0.model": "K100",
+      "products.0.variants.0.stock": 13
+    }
+  },
+  {
+    "question": "A200 怎么配对",
+    "intent": "technical",
+    "outcome": "answered",
+    "answer": [
+      "5 秒"
+    ],
+    "calls": [
+      {
+        "name": "knowledge_search",
+        "args": {
+          "top_k": 4,
+          "query": "A200 怎么配对"
+        },
+        "round": 1
+      }
+    ],
+    "evidence": {
+      "558fcd1c1256e320b8ffea0d8980f3123d4898d180db831bcf450b70f1ee959c-0": "5 秒"
+    }
+  },
+  {
+    "question": "K100 怎么用",
+    "intent": "technical",
+    "outcome": "answered",
+    "answer": [
+      "USB"
+    ],
+    "calls": [
+      {
+        "name": "knowledge_search",
+        "args": {
+          "top_k": 4,
+          "query": "K100 怎么用"
+        },
+        "round": 1
+      }
+    ],
+    "evidence": {
+      "cc5f08b5763dd7abefd7c254e0a7821ee3a0bbbd31581e1b247e1477f3cc8bbe-0": "USB"
+    }
+  },
+  {
+    "question": "C100 参数",
+    "intent": "product",
+    "outcome": "answered",
+    "answer": [
+      "65W"
+    ],
+    "calls": [
+      {
+        "name": "get_product_detail",
+        "args": {
+          "model": "C100"
+        },
+        "round": 1
+      }
+    ],
+    "cards": {
+      "products.0.model": "C100"
+    }
+  },
+  {
+    "question": "转人工客服",
+    "intent": "ticket",
+    "outcome": "escalated",
+    "answer": [
+      "转交"
+    ],
+    "calls": [],
+    "cards": {
+      "handoff.state": "pending"
+    }
+  },
+  {
+    "question": "隐私条款",
+    "intent": "policy",
+    "outcome": "answered",
+    "answer": [
+      "公共商品知识库"
+    ],
+    "calls": [
+      {
+        "name": "knowledge_search",
+        "args": {
+          "top_k": 4,
+          "query": "隐私条款"
+        },
+        "round": 1
+      }
+    ],
+    "evidence": {
+      "921a867142e0dfa3e80cdf001e7ac742ed3c43f0bf2fecc53c965ba2bf12dd00-0": "公共商品知识库"
+    }
+  },
+  {
+    "question": "退款标准",
+    "intent": "policy",
+    "outcome": "answered",
+    "answer": [
+      "实际支付金额"
+    ],
+    "calls": [
+      {
+        "name": "knowledge_search",
+        "args": {
+          "top_k": 4,
+          "query": "退款标准"
+        },
+        "round": 1
+      }
+    ],
+    "evidence": {
+      "a5fefa654f8c53498ea5947522c25bf27b5f428ec1d930934c952f01de1d1ed5-0": "实际支付金额"
+    }
+  },
+  {
+    "question": "耳机多久可以退货",
+    "intent": "policy",
+    "outcome": "answered",
+    "answer": [
+      "15天"
+    ],
+    "calls": [
+      {
+        "name": "knowledge_search",
+        "args": {
+          "top_k": 4,
+          "query": "耳机多久可以退货"
+        },
+        "round": 1
+      }
+    ],
+    "evidence": {
+      "demo-v1-headset": "15天"
+    }
+  },
+  {
+    "question": "人工",
+    "intent": "ticket",
+    "outcome": "escalated",
+    "answer": [
+      "转交"
+    ],
+    "calls": [],
+    "cards": {
+      "handoff.state": "pending"
+    }
+  },
+  {
+    "question": "真人",
+    "intent": "ticket",
+    "outcome": "escalated",
+    "answer": [
+      "转交"
+    ],
+    "calls": [],
+    "cards": {
+      "handoff.state": "pending"
+    }
+  },
+  {
+    "question": "取消退款，转人工",
+    "intent": "ticket",
+    "outcome": "escalated",
+    "answer": [
+      "转交"
+    ],
+    "calls": [],
+    "cards": {
+      "handoff.state": "pending"
+    }
+  },
+  {
+    "question": "你们太差了",
+    "intent": "ticket",
+    "outcome": "escalated",
+    "answer": [
+      "转交"
+    ],
+    "calls": [],
+    "cards": {
+      "handoff.state": "pending"
+    }
+  },
+  {
+    "question": "骗人",
+    "intent": "ticket",
+    "outcome": "escalated",
+    "answer": [
+      "转交"
+    ],
+    "calls": [],
+    "cards": {
+      "handoff.state": "pending"
+    }
+  },
+  {
+    "question": "我要起诉",
+    "intent": "ticket",
+    "outcome": "escalated",
+    "answer": [
+      "转交"
+    ],
+    "calls": [],
+    "cards": {
+      "handoff.state": "pending"
+    }
+  },
+  {
+    "question": "我要索赔",
+    "intent": "ticket",
+    "outcome": "escalated",
+    "answer": [
+      "转交"
+    ],
+    "calls": [],
+    "cards": {
+      "handoff.state": "pending"
+    }
+  },
+  {
+    "question": "查 ORD10001 订单",
+    "intent": "order",
+    "outcome": "answered",
+    "answer": [
+      "已签收"
+    ],
+    "calls": [
+      {
+        "name": "get_order_detail",
+        "args": {
+          "order_id": "ORD10001"
+        },
+        "round": 1
+      }
+    ],
+    "cards": {
+      "order.id": "ORD10001",
+      "order.status": "delivered"
+    }
+  },
+  {
+    "question": "蓝牙耳机有哪些",
+    "intent": "product",
+    "outcome": "answered",
+    "answer": [
+      "A100"
+    ],
+    "calls": [
+      {
+        "name": "search_products",
+        "args": {
+          "query": "耳机"
+        },
+        "round": 1
+      }
+    ],
+    "cards": {
+      "products.0.model": "A100"
+    }
+  },
+  {
+    "question": "ORD10002",
+    "intent": "logistics",
+    "outcome": "answered",
+    "answer": [
+      "运输中"
+    ],
+    "calls": [
+      {
+        "name": "get_order_detail",
+        "args": {
+          "order_id": "ORD10002"
+        },
+        "round": 1
+      },
+      {
+        "name": "get_logistics",
+        "args": {
+          "order_id": "ORD10002"
+        },
+        "round": 1
+      }
+    ],
+    "cards": {
+      "order.id": "ORD10002",
+      "order.status": "shipped"
+    },
+    "context": [
+      "快递到哪了"
+    ]
+  }
+]

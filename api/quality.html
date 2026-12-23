@@ -1,0 +1,163 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniDesk · 售后知识审核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f7;color:#192f3c;font:15px/1.65 system-ui,sans-serif}header{background:#102d36;color:white;padding:17px 5%;display:flex;align-items:center;justify-content:space-between}header b{letter-spacing:1px;font-size:19px}main{max-width:1190px;margin:32px auto;padding:0 24px}h1{font-size:29px;margin:0}h2{font-size:17px;margin:0 0 12px}p,small{color:#556976}section{padding:20px;background:white;border:1px solid #dae2e6;border-radius:12px;margin:16px 0;overflow:auto}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}input,button,textarea,select{font:inherit;padding:8px 12px;border:1px solid #bfced4;border-radius:7px;color:inherit;background:white;max-width:100%}button{cursor:pointer;font-weight:600}button:hover{border-color:#078570}button.primary{background:#00695c;color:white;border-color:#00695c}button:disabled{opacity:.45;cursor:default}textarea,pre{width:100%;font:13px/1.6 Consolas,monospace;background:#f6f8fa}textarea{height:210px;margin:12px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px}table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid #e1e8eb;overflow-wrap:anywhere}th{font-weight:500;color:#576e78;background:#f4f7f8}.good{color:#00695c}.warn{color:#974016}#status{padding:12px 16px;background:#e3eeee;border-radius:8px;overflow-wrap:anywhere}summary{cursor:pointer;margin:8px 0}#summary{font-weight:600;margin:10px 0}#card{max-width:490px;margin:8vh auto}#card input{width:100%;margin:6px 0 14px}#history{max-width:100%}[hidden]{display:none!important}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;margin:16px 0}
+#cards div{background:#eff6f5;padding:14px;border-radius:9px;color:#275653}
+#cards b{display:block;font-size:21px}#report td{min-width:94px}#report td:last-child{min-width:180px}
+#job,#version{overflow-wrap:anywhere;color:#506675;font-size:13px}
+#diff{padding:14px 0;border-top:1px solid #dbe6e8;margin:20px 0}
+#ackbox{display:block;background:#fff4df;padding:12px;margin:12px 0;border-radius:8px}
+#editForm input{width:105px}#editForm .wide{width:250px}#editForm td{padding:5px}
+#desk summary{font-weight:600}#desk input[type=checkbox]{accent-color:#00695c}
+</style>
+<header><b>OmniDesk</b><span id="who">知识运营 / 售后质检</span></header>
+<main><section id="card"><h1>售后知识审核台</h1><p>使用 OmniDesk 管理员账号登录。会话令牌仅保存在当前页面内存中。</p>
+<label>账号<input id="user" autocomplete="username"></label><label>密码<input id="pass" type="password" autocomplete="current-password"></label><button id="login" class="primary">进入工作台</button></section>
+<div id="desk" hidden><div class="row"><h1>售后期限规则</h1><button id="logout">退出</button></div>
+<p>检查历史回答中的天数，核对规则例外，并在发布前验证受影响的问题。</p>
+<section><h2>01　选择权限组与版本</h2><div class="row"><input id="group" value="demo_shop" aria-label="权限组"><button id="refresh">刷新版本</button><select id="history" aria-label="历史版本"></select><button id="view">查看版本</button></div><p id="active"></p></section>
+<section><h2>02　准备完整知识快照</h2><div class="row"><button id="sample">加载模拟案例</button><input type="file" id="file" accept=".json" aria-label="导入 JSON 快照"><small>仅导入已脱敏的数据。每组最多 500 条规则和 200 个案例。</small></div>
+<details id="editor"><summary>按条款编辑 · 原始标注保持独立</summary>
+<div id="editForm"></div><button id="apply">应用到草稿</button>
+<small>更新期限时须同时更新条款正文并核对出处。人工确认前请勿修改回归标注。</small></details>
+<details><summary>高级编辑 · 快照与标注 JSON</summary>
+<textarea id="body" spellcheck="false" aria-label="候选快照 JSON" placeholder="加载模拟案例，或导入 JSON 后在这里修订。"></textarea></details>
+<div class="row"><button id="draft" class="primary">保存候选并评测</button><small>修改不会直接生效。历史回复仅用于本次检查。</small></div></section>
+<section id="result" hidden><h2>03　核对证据与发布条件</h2><div id="version"></div><div id="summary"></div>
+<table><thead><tr><th>历史问题</th><th>标注天数</th><th>规则天数</th><th>证据</th><th>质检提示</th></tr></thead><tbody id="rows"></tbody></table>
+<div id="diff"><div class="row"><b>同题对照 · 保留基线标注</b><button id="retry" hidden>重新评测</button></div>
+<div class="row"><div id="job"></div><button id="trace" hidden>查看执行轨迹</button></div><pre id="timeline" hidden></pre><small id="cohort"></small><div id="cards"></div>
+<table id="report" hidden><thead><tr><th>案例</th><th>原标注</th><th>原判定 → 新判定</th><th>证据排名</th><th>复核建议</th></tr></thead><tbody id="changes"></tbody></table>
+<label id="ackbox" hidden><input type="checkbox" id="ack">已核对政策原文、标注变更和全部退化项，确认本次变更符合业务依据。</label></div>
+<details><summary>影响范围及阻塞原因</summary><pre id="impact"></pre></details>
+<details><summary>证据与规则关系</summary><pre id="graph"></pre></details>
+<div class="row"><input id="question" value="耳机退货几天" aria-label="检索问题"><button id="probe">对照检索</button></div><pre id="evidence" hidden></pre>
+<div class="row"><input id="reason" maxlength="120" placeholder="填写复核或回滚原因"><button class="primary" id="publish">审核并发布</button><button id="rollback">回滚到此版本</button></div><small>仅操作上方已保存的版本。作者不能自行发布，回滚仅可选择曾发布的版本。</small></section></div>
+<div role="status" id="status">使用演示权限组可独立验证，不影响其他组。</div></main>
+<script>
+const el=id=>document.getElementById(id),show=(id,s)=>el(id).textContent=s,pretty=x=>JSON.stringify(x,null,2)
+let token='',selected='',generation=0,username='',published=new Set()
+async function api(path,data){
+ const res=await fetch(path,{method:data?'POST':'GET',headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:data?JSON.stringify(data):undefined})
+ const result=await res.json()
+ if(!res.ok)throw Error(typeof result.detail==='string'?result.detail:pretty(result.detail))
+ return result
+}
+function action(id,fn){el(id).onclick=async()=>{el(id).disabled=true;show('status','处理中…');try{await fn();show('status','操作完成')}catch(e){show('status',e.message);el('status').scrollIntoView({block:'nearest'})}finally{el(id).disabled=false;if(selected)buttons()}}}
+function clearResult(){clearTimeout(timer);comparison=null;selected='';el('result').hidden=true}
+function group(){return el('group').value.trim()}
+async function refresh(){
+ clearResult()
+ const r=await api('/quality/groups/'+encodeURIComponent(group()))
+ generation=r.generation;published=new Set(r.events.filter(e=>e.action==='publish').map(e=>e.rid))
+ show('active','发布序号 '+generation+'　当前生效 '+(r.active||'尚未发布'))
+ el('history').replaceChildren(...r.events.map(e=>new Option(e.action+' · '+e.actor+' · '+e.rid,e.rid)))
+}
+let detail,comparison,timer
+function renderForm(){
+ const data=JSON.parse(el('body').value)
+ const table=document.createElement('table')
+ const fields=['id','title','category','campaign','days','content','source']
+ const head=table.createTHead().insertRow()
+ for(const text of ['编号','规则标题','品类','活动（可选）','天数','条款原文','来源'])head.insertCell().textContent=text
+ const list=table.createTBody()
+ for(const item of data.chunks){
+  const row=list.insertRow()
+  for(const key of fields){
+   const input=document.createElement('input');input.value=item[key]??(key==='category'?'通用':'');input.dataset.key=key
+   if(key==='id')input.readOnly=true
+   if(key==='content')input.className='wide'
+   input.oninput=()=>{clearResult();el('draft').disabled=true;show('status','请先应用条款修改，再提交评测。')}
+   row.insertCell().append(input)
+  }
+ }
+ el('editForm').replaceChildren(table);el('draft').disabled=false
+}
+action('apply',async()=>{
+ const data=JSON.parse(el('body').value)
+ el('editForm').querySelectorAll('tbody tr').forEach((row,i)=>{
+  for(const input of row.querySelectorAll('input')){
+   const key=input.dataset.key
+   data.chunks[i][key]=key==='days'?Number(input.value):key==='campaign'&&!input.value?null:input.value
+  }
+ })
+ el('body').value=pretty(data);clearResult();el('draft').disabled=false
+})
+el('editor').ontoggle=()=>{if(el('editor').open&&!el('draft').disabled&&el('body').value)renderForm()}
+function display(n){return n==null?'—':Math.round(n*1000)/10+'%'}
+async function poll(id){
+ const d=await api('/quality/versions/'+id+'/comparison')
+ if(selected!==id)return
+ comparison=d;el('trace').hidden=!d.trace;el('timeline').hidden=true
+ const state={queued:'排队中',running:'正在重放',done:'评测完成',failed:'任务失败',absent:'尚未评测'}
+ show('job',[state[d.state],d.stale?'历史基线':'',d.trace?'Trace '+d.trace:''].filter(Boolean).join(' · '))
+ el('retry').hidden=!['absent','failed'].includes(d.state)
+ show('cohort','');el('cards').replaceChildren();el('report').hidden=true;el('ackbox').hidden=true
+ if(d.state==='running'||d.state==='queued')timer=setTimeout(()=>poll(id).catch(e=>show('job',e.message)),1500)
+ if(d.report){
+  const r=d.report
+  show('cohort',r.before?'旧版 '+r.before.n+' 个问题固定标注，新增加的 '+r.new_cases+' 个问题单独展示。':'首次发布，展示当前标注集。')
+  const metric=k=>(r.before?display(r.before[k])+' → ':'')+display(r.after?.[k])
+  for(const [name,value] of [['规则命中率',metric('accuracy')],['BM25 召回 @3',metric('recall3')],['MRR @10',metric('mrr10')],['基线退化 / 改标',r.regressions.length+' / '+r.label_changes.length]]){
+   const box=document.createElement('div'),num=document.createElement('b');num.textContent=value;box.append(name,num);el('cards').append(box)
+  }
+  const value=x=>!x?'—':x.days==null?'待核实':x.days+' 天'
+  el('changes').replaceChildren(...r.rows.map(row=>{
+   const tr=document.createElement('tr')
+   for(const x of [row.id,row.days+' 天',value(row.before)+' → '+value(row.after),(row.before?.rank||'—')+' → '+(row.after.rank||'未入前十'),row.actions.join(' · ')||'未发现差异'])tr.insertCell().textContent=x
+   if(row.regression||row.label_changed)tr.className='warn'
+   const explain=document.createElement('details'),title=document.createElement('summary')
+   title.textContent='查看证据';explain.append(title)
+   const ids=new Set([row.expected,row.after.hit,...row.after.top])
+   const prior=d.baseline_chunks.find(c=>c.id===row.before?.hit)
+   if(prior){const p=document.createElement('p');p.textContent='原版 · '+prior.source+' · '+prior.content;explain.append(p)}
+   for(const rule of detail.snapshot.chunks.filter(c=>ids.has(c.id))){
+    const p=document.createElement('p');p.textContent='候选 · '+rule.id+' · '+rule.source+' · '+rule.content;explain.append(p)
+   }
+   tr.lastChild.append(explain);return tr
+  }))
+  el('report').hidden=false
+  el('ackbox').hidden=d.stale||!(r.regressions.length||r.label_changes.length)
+ }
+ buttons()
+}
+action('trace',async()=>{
+ const key=comparison.trace,trace=await api('/traces/'+key)
+ if(comparison?.trace!==key)return
+ show('timeline',trace.events.filter(e=>e.latency_ms!=null).map(e=>[e.stage,e.status,e.latency_ms+' ms',e.cases==null?'':e.cases+' 条问题'].join('   ')).join('\n'))
+ el('timeline').hidden=false
+})
+el('ack').onchange=()=>buttons()
+action('retry',async()=>{const id=selected;await api('/quality/versions/'+id+'/comparison',{});await poll(id)})
+function buttons(){
+ el('publish').disabled=!detail.report.publishable||detail.author===username||detail.base_generation!==generation||comparison?.state!=='done'||comparison.stale||(!el('ackbox').hidden&&!el('ack').checked)
+ el('rollback').disabled=!published.has(selected)||selected===detail.active
+}
+async function inspect(id,report){
+ if(!id)throw Error('请先选择版本')
+ const d=await api('/quality/versions/'+id)
+ if(d.snapshot.group!==group())throw Error('请刷新当前权限组')
+ clearTimeout(timer);comparison=null;el('ack').checked=false;detail=d;selected=id;generation=d.generation;el('result').hidden=false;el('evidence').hidden=true
+ el('body').value=pretty(d.snapshot);renderForm()
+ const r=report||d.original_report||d.report
+ show('version','当前查看 '+id+'　提交人 '+d.author+'　基线序号 '+d.base_generation)
+ show('summary','提交时规则回放 '+r.passed+' / '+r.total+'　'+(r.publishable?'满足规则门槛':'存在阻塞项')+'　历史回复偏差 '+r.results.filter(a=>a.verdict==='days_mismatch').length+' 条')
+ const labels={days_match:'天数一致',days_mismatch:'历史回复天数不符',review:'人工复核',unlabeled_answer:'未保存历史回答',reference_mismatch:'与标注不符',clarify:'缺少条件',conflict:'规则冲突',missing:'缺失规则'}
+ el('rows').replaceChildren(...r.results.map((a,i)=>{
+ const c=d.snapshot.cases[i],hit=d.snapshot.chunks.find(t=>t.id===a.hit),tr=document.createElement('tr')
+ for(const v of [c.question,c.expected_days,a.days??'—',hit?.source||'—',labels[a.verdict]||a.verdict])tr.insertCell().textContent=v
+ tr.lastChild.className=!a.passed||a.verdict==='days_mismatch'?'warn':'good';return tr}))
+ show('impact',pretty({'受影响案例':r.impacted,'冲突切片':r.conflicts,'未覆盖规则':r.uncovered,'丢失或改写的基线案例':r.dropped}))
+ show('graph',d.edges.map(e=>e.join('  →  ')).join('\n'));buttons();await poll(id)
+}
+action('login',async()=>{const password=el('pass').value;el('pass').value='';token=(await api('/auth/login',{username:el('user').value,password})).access_token;const me=await api('/auth/me');if(me.role!=='admin'){await api('/auth/logout',{});token='';throw Error('需要管理员账号')}username=me.username;show('who','管理员 · '+username);el('desk').hidden=false;el('card').hidden=true;await refresh()})
+action('logout',async()=>{try{await api('/auth/logout',{})}finally{location.reload()}})
+action('refresh',refresh);action('view',()=>inspect(el('history').value))
+action('sample',async()=>{const data=await api('/quality/sample');el('group').value=data.group;await refresh();el('body').value=pretty(data);renderForm();el('editor').open=true})
+el('file').onchange=async()=>{clearResult();if(el('file').files[0]){el('body').value=await el('file').files[0].text();renderForm();el('editor').open=true}}
+el('group').oninput=clearResult;el('body').oninput=()=>{clearResult();el('editor').open=false;el('draft').disabled=false}
+action('draft',async()=>{const data=JSON.parse(el('body').value);if(data.group!==group())throw Error('快照权限组必须与选中组一致');const r=await api('/quality/drafts',data);await refresh();await inspect(r.id,r.report)})
+action('probe',async()=>{show('evidence',pretty(await api('/quality/versions/'+selected+'/probe',{question:el('question').value})));el('evidence').hidden=false})
+for(const op of ['publish','rollback'])action(op,async()=>{const id=selected;if(!confirm('确认变更 '+group()+' 的线上规则版本为 '+id+'？'))return;await api('/quality/versions/'+id+'/'+op,{generation,reason:el('reason').value,reviewed_run:el('ack').checked?comparison.id:null});await refresh();await inspect(id)})
+</script></html>

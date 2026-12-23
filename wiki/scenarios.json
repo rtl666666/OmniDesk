@@ -1,0 +1,167 @@
+[
+  {
+    "group": "handoff",
+    "question": "人工",
+    "intent": "ticket",
+    "tools": [],
+    "outcome": "escalated",
+    "answer": "已转交人工客服，请在「我的售后」查看接单与回复。",
+    "card_types": [
+      "handoff"
+    ]
+  },
+  {
+    "group": "decline_handoff",
+    "question": "不用转人工，帮我看一下 ORD10002 的物流",
+    "intent": "logistics",
+    "tools": [
+      "get_order_detail",
+      "get_logistics"
+    ],
+    "outcome": "answered",
+    "answer": "ORD10002 · 运输中 · 极光头戴耳机 A200-0、雾凇机械键盘 K100-0\n已揽件 → 运输中",
+    "card_types": [
+      "order",
+      "tracking"
+    ]
+  },
+  {
+    "group": "protocol",
+    "question": "C100 支持 PD 3.0 协议吗？",
+    "intent": "product",
+    "tools": [
+      "get_product_detail"
+    ],
+    "outcome": "answered",
+    "answer": "C100 轻旅快充头 · ¥129\n65W · PD 3.0 · 双 USB-C · 兼容A100、兼容A200、支持65W",
+    "card_types": [
+      "products"
+    ]
+  },
+  {
+    "group": "receipt",
+    "question": "ORD10001 的退款已收到，谢谢",
+    "intent": "ack",
+    "tools": [],
+    "outcome": "feedback",
+    "answer": "收到，谢谢反馈。本轮没有提交新的申请。",
+    "card_types": []
+  },
+  {
+    "group": "clarification",
+    "question": "订单 ORD10001 是不是买的 K100？想换货",
+    "intent": "exchange",
+    "tools": [
+      "get_order_detail"
+    ],
+    "outcome": "clarify",
+    "answer": "商品型号与订单不符，请核对后重试。",
+    "card_types": [
+      "order"
+    ]
+  },
+  {
+    "group": "policy",
+    "question": "退款标准",
+    "intent": "policy",
+    "tools": [
+      "knowledge_search"
+    ],
+    "outcome": "answered",
+    "answer": "模拟商城退款标准\n退货申请经审核及收货确认后，按该商品实际支付金额模拟退款。重复申请不重复退款。本商城不发生真实资金划转。",
+    "card_types": []
+  },
+  {
+    "group": "color",
+    "question": "A100 是什么颜色？",
+    "intent": "product",
+    "tools": [
+      "get_product_detail"
+    ],
+    "outcome": "answered",
+    "answer": "A100 可选颜色：黑色、白色、蓝色",
+    "card_types": [
+      "products"
+    ]
+  },
+  {
+    "group": "followup",
+    "question": "A100 连不上蓝牙",
+    "intent": "technical",
+    "tools": [
+      "knowledge_search"
+    ],
+    "outcome": "answered",
+    "answer": "长按配对键 5 秒进入配对模式。请确认耳机是否进入配对模式。",
+    "card_types": []
+  },
+  {
+    "group": "followup",
+    "question": "还是不行",
+    "intent": "technical",
+    "tools": [
+      "knowledge_search"
+    ],
+    "outcome": "answered",
+    "answer": "请删除手机中的旧配对记录。删除后能在可用设备中找到耳机吗？",
+    "card_types": []
+  },
+  {
+    "group": "followup",
+    "question": "依然不行",
+    "intent": "technical",
+    "tools": [
+      "knowledge_search"
+    ],
+    "outcome": "answered",
+    "answer": "请重新连接耳机，告诉我手机显示的错误提示。",
+    "card_types": []
+  },
+  {
+    "group": "followup",
+    "question": "还是没解决",
+    "intent": "ticket",
+    "tools": [],
+    "outcome": "escalated",
+    "answer": "已转交人工客服，请在「我的售后」查看接单与回复。",
+    "card_types": [
+      "handoff"
+    ]
+  },
+  {
+    "group": "multi_issue",
+    "question": "查 ORD10002 物流，同时对比 A100 和 A200",
+    "intent": "logistics",
+    "tools": [
+      "get_order_detail",
+      "get_logistics",
+      "compare_products"
+    ],
+    "outcome": "answered",
+    "answer": "ORD10002 · 运输中 · 极光头戴耳机 A200-0、雾凇机械键盘 K100-0\n已揽件 → 运输中\nA100 云声降噪耳机 · ¥299\n蓝牙 5.3 · AAC · 续航 30 小时 · USB-C · 支持蓝牙 5.3\nA200 极光头戴耳机 · ¥599\n蓝牙 5.4 · LDAC · 续航 50 小时 · USB-C · 支持蓝牙 5.4",
+    "card_types": [
+      "order",
+      "products",
+      "tracking"
+    ]
+  },
+  {
+    "group": "after_sale",
+    "question": "帮我查 ORD10001 的售后进度",
+    "intent": "progress",
+    "tools": [
+      "order_cases"
+    ],
+    "outcome": "answered",
+    "answer": "ORD10001 暂无售后记录。",
+    "card_types": [
+      "cases"
+    ]
+  },
+  {
+    "group": "blank_image",
+    "question": "纯白测试图",
+    "answer": "没有可靠的商品匹配，请重拍清晰的商品正面或输入型号。",
+    "candidates": []
+  }
+]

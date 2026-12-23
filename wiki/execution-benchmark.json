@@ -1,0 +1,370 @@
+{
+  "planner": "scripted, no remote inference",
+  "results": {
+    "fixed": {
+      "total": 8,
+      "completed": 5,
+      "checks_passed": 6,
+      "decisions": 0,
+      "mean_rounds": 1.125,
+      "cases": [
+        {
+          "case": "stock",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "single",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "check_inventory"
+          ],
+          "outcome": "answered",
+          "ms": 32.64
+        },
+        {
+          "case": "order",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "single",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "get_order_detail"
+          ],
+          "outcome": "answered",
+          "ms": 21.37
+        },
+        {
+          "case": "shipping",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "single",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "get_order_detail",
+            "get_logistics"
+          ],
+          "outcome": "answered",
+          "ms": 33.33
+        },
+        {
+          "case": "mixed",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "get_order_detail",
+            "get_logistics",
+            "compare_products"
+          ],
+          "outcome": "answered",
+          "ms": 45.56
+        },
+        {
+          "case": "eligible",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 2,
+          "planner_decisions": 0,
+          "calls": [
+            "get_order_detail",
+            "check_return_eligibility"
+          ],
+          "outcome": "answered",
+          "ms": 40.84
+        },
+        {
+          "case": "transient",
+          "answer_ok": false,
+          "completed": false,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "check_inventory"
+          ],
+          "outcome": "degraded",
+          "ms": 19.7
+        },
+        {
+          "case": "backup",
+          "answer_ok": false,
+          "completed": false,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "check_inventory"
+          ],
+          "outcome": "degraded",
+          "ms": 20.65
+        },
+        {
+          "case": "partial",
+          "answer_ok": true,
+          "completed": false,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "get_order_detail",
+            "get_logistics",
+            "compare_products"
+          ],
+          "outcome": "partial",
+          "ms": 48.35
+        }
+      ]
+    },
+    "always": {
+      "total": 8,
+      "completed": 7,
+      "checks_passed": 8,
+      "decisions": 10,
+      "mean_rounds": 1.25,
+      "cases": [
+        {
+          "case": "stock",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "single",
+          "rounds": 1,
+          "planner_decisions": 1,
+          "calls": [
+            "check_inventory"
+          ],
+          "outcome": "answered",
+          "ms": 21.49
+        },
+        {
+          "case": "order",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "single",
+          "rounds": 1,
+          "planner_decisions": 1,
+          "calls": [
+            "get_order_detail"
+          ],
+          "outcome": "answered",
+          "ms": 22.07
+        },
+        {
+          "case": "shipping",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "single",
+          "rounds": 1,
+          "planner_decisions": 1,
+          "calls": [
+            "get_order_detail",
+            "get_logistics"
+          ],
+          "outcome": "answered",
+          "ms": 34.18
+        },
+        {
+          "case": "mixed",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 1,
+          "calls": [
+            "get_order_detail",
+            "get_logistics",
+            "compare_products"
+          ],
+          "outcome": "answered",
+          "ms": 47.64
+        },
+        {
+          "case": "eligible",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 2,
+          "planner_decisions": 2,
+          "calls": [
+            "get_order_detail",
+            "check_return_eligibility"
+          ],
+          "outcome": "answered",
+          "ms": 41.93
+        },
+        {
+          "case": "transient",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 1,
+          "calls": [
+            "check_inventory",
+            "check_inventory"
+          ],
+          "outcome": "answered",
+          "ms": 95.78
+        },
+        {
+          "case": "backup",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 2,
+          "planner_decisions": 2,
+          "calls": [
+            "check_inventory",
+            "check_inventory",
+            "get_product_detail"
+          ],
+          "outcome": "answered",
+          "ms": 109.16
+        },
+        {
+          "case": "partial",
+          "answer_ok": true,
+          "completed": false,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 1,
+          "calls": [
+            "get_order_detail",
+            "get_logistics",
+            "compare_products",
+            "get_logistics"
+          ],
+          "outcome": "partial",
+          "ms": 115.01
+        }
+      ]
+    },
+    "adaptive": {
+      "total": 8,
+      "completed": 7,
+      "checks_passed": 8,
+      "decisions": 2,
+      "mean_rounds": 1.25,
+      "cases": [
+        {
+          "case": "stock",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "single",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "check_inventory"
+          ],
+          "outcome": "answered",
+          "ms": 24.44
+        },
+        {
+          "case": "order",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "single",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "get_order_detail"
+          ],
+          "outcome": "answered",
+          "ms": 25.2
+        },
+        {
+          "case": "shipping",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "single",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "get_order_detail",
+            "get_logistics"
+          ],
+          "outcome": "answered",
+          "ms": 34.7
+        },
+        {
+          "case": "mixed",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 1,
+          "calls": [
+            "get_order_detail",
+            "get_logistics",
+            "compare_products"
+          ],
+          "outcome": "answered",
+          "ms": 50.19
+        },
+        {
+          "case": "eligible",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 2,
+          "planner_decisions": 0,
+          "calls": [
+            "get_order_detail",
+            "check_return_eligibility"
+          ],
+          "outcome": "answered",
+          "ms": 41.91
+        },
+        {
+          "case": "transient",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 0,
+          "calls": [
+            "check_inventory",
+            "check_inventory"
+          ],
+          "outcome": "answered",
+          "ms": 102.67
+        },
+        {
+          "case": "backup",
+          "answer_ok": true,
+          "completed": true,
+          "mode": "react",
+          "rounds": 2,
+          "planner_decisions": 0,
+          "calls": [
+            "check_inventory",
+            "check_inventory",
+            "get_product_detail"
+          ],
+          "outcome": "answered",
+          "ms": 118.43
+        },
+        {
+          "case": "partial",
+          "answer_ok": true,
+          "completed": false,
+          "mode": "react",
+          "rounds": 1,
+          "planner_decisions": 1,
+          "calls": [
+            "get_order_detail",
+            "get_logistics",
+            "compare_products",
+            "get_logistics"
+          ],
+          "outcome": "partial",
+          "ms": 117.51
+        }
+      ]
+    }
+  }
+}

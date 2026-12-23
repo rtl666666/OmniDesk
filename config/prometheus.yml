@@ -1,0 +1,30 @@
+# Prometheus 配置文件 — OmniDesk 智能客服系统
+
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    cluster: 'omnidesk'
+    environment: 'production'
+
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: ["alertmanager:9093"]
+rule_files:
+  - "alerts/*.yml"
+
+scrape_configs:
+  # OmniDesk 主应用指标
+  - job_name: 'omnidesk-app'
+    static_configs:
+      - targets: ['omnidesk:8000']
+        labels:
+          service: 'omnidesk'
+    scrape_interval: 10s
+    metrics_path: '/metrics'
+
+  # Prometheus 自监控
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
